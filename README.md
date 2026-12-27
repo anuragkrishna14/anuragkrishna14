@@ -18,6 +18,8 @@
   <a href="https://github.com/anuragkrishna14/Simple-Clock"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/simple-clock-dark.svg"><img src="assets/simple-clock-light.svg" width="400" alt="Simple Clock. HTML, CSS, JavaScript"></picture></a>
 </p>
 
+<h3 align="center">What I build with</h3>
+
 <p align="center">
   <code>JavaScript</code>
   <code>TypeScript</code>
