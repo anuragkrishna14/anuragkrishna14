@@ -2,10 +2,14 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="804" alt="Anurag Krishna"></picture>
 </p>
 
+<h3 align="center">Full-stack web developer from Bihar, India</h3>
+
 <p align="center">
-  Full-stack web developer from Bihar, India<br>
-  <a href="https://anuragkrishna14.github.io/portfolio/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/anuragkrishna14">LinkedIn</a>
+  I have a strong maths background, and I learn new tech by building with it.<br>
+  <a href="https://anuragkrishna14.github.io/portfolio/"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/anuragkrishna14"><b>LinkedIn</b></a>
 </p>
+
+<h3 align="center">Things I've built</h3>
 
 <p align="center">
   <a href="https://github.com/anuragkrishna14/SMS-Spam-Detection-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sms-spam-dark.svg"><img src="assets/sms-spam-light.svg" width="400" alt="SMS Spam Detection. Python, scikit-learn"></picture></a>
